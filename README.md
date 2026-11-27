@@ -17,3 +17,18 @@ Learning version control, repository management, branching, commits, and collabo
 - [ ] Making commits
 - [ ] Creating branches
 - [ ] Opening pull requests
+## Git Skills Acquired
+
+- Installed Git on Windows.
+- Configured Git identity.
+- Created a local repository.
+- Initialised Git tracking.
+- Created my first commit.
+- Connected a local repository to GitHub.
+
+## Next Learning Objectives
+
+- Understand file modifications.
+- Learn Git branching.
+- Understand Pull Requests.
+- Learn collaborative development.
