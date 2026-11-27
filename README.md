@@ -34,3 +34,7 @@ Learning version control, repository management, branching, commits, and collabo
 - Learn collaborative development.
 # I am adding on my own
 - Let see if I can do something
+# Thank God is Friday
+- Trying out a  couple of things
+- I hope to get it  right this time around
+- I am on the move guys
