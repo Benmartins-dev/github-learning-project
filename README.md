@@ -38,3 +38,8 @@ Learning version control, repository management, branching, commits, and collabo
 - Trying out a  couple of things
 - I hope to get it  right this time around
 - I am on the move guys
+## Branching Practice
+This change was created on the feature-readme-improvements branch.
+- Created a feature branch.
+- Switched from main to the feature branch.
+- Practised an isolated change before integration.
