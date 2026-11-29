@@ -51,3 +51,8 @@ This change is being proposed through a GitHub Pull Request.
 ## How to Use This Repository
 This repository contains practical exercises for learning Git and GitHub.
 Follow the lessons in sequence and practise each command in your local copy.
+## Right About Now I am on Exercise on INEC Pictures
+- What format is allowed
+- The size allowed
+- The correct measurement on L and B
+- The background colour
