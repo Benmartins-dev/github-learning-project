@@ -55,4 +55,5 @@ Follow the lessons in sequence and practise each command in your local copy.
 - Format
 - measurement
 - colour
-- size
+- size of picture
+
