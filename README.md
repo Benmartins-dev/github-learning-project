@@ -43,3 +43,8 @@ This change was created on the feature-readme-improvements branch.
 - Created a feature branch.
 - Switched from main to the feature branch.
 - Practised an isolated change before integration.
+## Pull Request Practice
+This change is being proposed through a GitHub Pull Request.
+- Created a dedicated feature branch.
+- Prepared a change for review.
+- Will request integration into main through a Pull Request.
