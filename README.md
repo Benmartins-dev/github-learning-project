@@ -48,3 +48,6 @@ This change is being proposed through a GitHub Pull Request.
 - Created a dedicated feature branch.
 - Prepared a change for review.
 - Will request integration into main through a Pull Request.
+## How to Use This Repository
+This repository contains practical exercises for learning Git and GitHub.
+Follow the lessons in sequence and practise each command in your local copy.
